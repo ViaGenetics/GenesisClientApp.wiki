@@ -23,7 +23,7 @@ Since the data gets transferred over to the Cloud a good bandwidth always helps 
 * virtualenv 
 * requests
 * A valid Genesis account
-* Linux or MacOSX computer with access to the stored files
+* 64 bit Linux or MacOSX computer with access to the stored files
 
 
 ###Supported OS
